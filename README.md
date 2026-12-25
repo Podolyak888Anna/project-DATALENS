@@ -1,6 +1,6 @@
 # Проект: анализ ДТП с участием мотоциклов
 
-Автор: Подоляк Анна
+Автор: Подоляк Анна 
 
 ## Исследовательский вопрос
 Водители какого возраста и с каким объёмом двигателя чаще всего попадают в ДТП, и в какие годы это происходило чаще?
@@ -8,7 +8,7 @@
 ## Использованные данные
 Открытый CSV-файл с данными о ДТП (Kaggle, `Vehicles0515`).
 Из-за большого размера (194 МБ) файл `source.csv` приложен в разделе **Releases** репозитория.
-Основные колонки: `Accident_Index`, `Vehicle_Type`, `Age_of_Driver`, `Age_Band_of_Driver`, `Sex_of_Driver`, `Engine_Capacity_(CC)`.
+Основные колонки: `Accident_Index`, `Vehicle_Type`, `Age_of_Driver`, `Age_Band_of_Driver`, `Sex_of_Driver`, `Engine_Capacity_(CC)`. Дашборд лежит в Dashboard/LINK.txt 
 
 ## Структура проекта
 - `data/source.csv` — исходные данные (скачать из Releases и положить сюда)
